@@ -1,0 +1,181 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 24rem;
+  font-size: 0.875rem;
+  user-select: none;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: var(--border-width) solid var(--border-secondary);
+  padding-bottom: 0.75rem;
+}
+
+.title {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+}
+
+.version {
+  font-size: 0.75rem;
+  color: var(--fg-muted);
+  font-family: monospace;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--fg-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.value {
+  font-family: monospace;
+  color: var(--fg-primary);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.fileInputLabel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 0.5rem;
+  cursor: pointer;
+  background-color: var(--bg-surface);
+  border: var(--border-width) dashed var(--border-primary);
+  padding: 0.75rem;
+  transition: all 0.2s;
+}
+
+.fileInputLabel:hover {
+  background-color: var(--fg-primary);
+  color: var(--bg-background);
+}
+
+.slider {
+  width: 100%;
+  height: 4px;
+  background-color: var(--border-secondary);
+  border-radius: 999px; /* Keep round for slider track? Or strict square? */
+  appearance: none;
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background-color: var(--fg-primary);
+  border: 2px solid var(--bg-background); /* hollow look? or solid? */
+  border-radius: 50%; /* or 0 for square? */
+  cursor: pointer;
+}
+
+/* Let's go square for thumb */
+.slider::-webkit-slider-thumb {
+  border-radius: 0;
+}
+
+.colorInput {
+  width: 2rem;
+  height: 2rem;
+  border: var(--border-width) solid var(--border-primary);
+  cursor: pointer;
+  background: none;
+  padding: 0;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background-color: var(--border-secondary);
+  border: var(--border-width) solid var(--border-primary);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: var(--fg-primary);
+  transition: width 0.3s ease-out;
+}
+
+.recordingInfo {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--fg-muted);
+}
+
+/* Tab Styles */
+.tabContainer {
+  display: flex;
+  background-color: var(--bg-background);
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-secondary);
+}
+
+.tabButton {
+  flex: 1;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+.activeTab {
+  background-color: var(--text-primary);
+  color: var(--bg-surface);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.inactiveTab {
+  color: var(--text-secondary);
+  background: transparent;
+}
+
+.inactiveTab:hover {
+  color: var(--text-primary);
+}
+
+/* Button & Divider */
+.separator {
+  border-bottom: var(--border-width) solid var(--border-secondary);
+  margin: 0.25rem 0;
+}
+
+.actionButton {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}

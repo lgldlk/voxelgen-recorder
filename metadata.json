@@ -1,0 +1,5 @@
+{
+  "name": "VoxelGen Recorder",
+  "description": "A browser-based tool to voxelize 3D models and record transparent WebM videos.",
+  "requestFramePermissions": []
+}
